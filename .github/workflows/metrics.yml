@@ -1,0 +1,49 @@
+name: Metrics
+
+# 每天 03:00 UTC（北京 11:00）刷新一次统计卡；也可以在 Actions 页面手动点 Run workflow
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # 有 METRICS_TOKEN 就用它，没有就退回 GITHUB_TOKEN（零配置，够用）
+          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          user: ZixiangZhouSCAU
+          filename: github-metrics.svg
+
+          # 提交到 metrics 分支，主分支保持干净
+          output_action: commit
+          committer_branch: metrics
+
+          template: classic
+          config_timezone: Asia/Shanghai
+
+          # 卡片主体
+          base: header, activity, community, repositories, metadata
+
+          # 语言分布（横向条）
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_languages_sections: most-used
+          plugin_languages_details: percentage
+          plugin_languages_other: yes
+
+          # 半年提交日历
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+
+          # 编码习惯（活跃时段、常用语言）
+          plugin_habits: yes
+          plugin_habits_days: 14
+          plugin_habits_charts_type: graph
