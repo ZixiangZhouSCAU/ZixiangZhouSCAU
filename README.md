@@ -34,20 +34,12 @@
 <br/>
 
 <div align="center">
-  <img width="92%" src="https://cdn.jsdelivr.net/gh/ZixiangZhouSCAU/ZixiangZhouSCAU@metrics/github-metrics.svg" alt="GitHub metrics" />
+  <img width="72%" src="https://cdn.jsdelivr.net/gh/ZixiangZhouSCAU/ZixiangZhouSCAU@metrics/github-metrics.svg" alt="GitHub metrics" />
 </div>
 
 <br/>
 
-## 🧭 Currently building
-
-| Repository | What it is | Stack |
-| :--- | :--- | :--- |
-| [**scau-gis**](https://github.com/ZixiangZhouSCAU/scau-gis) | 华南农业大学地理信息科学 · 课程与竞赛资料 `15★` | `Python` |
-| [**ZixiangZhouSCAU.github.io**](https://zixiangzhouscau.github.io/) | 个人学术主页 | `SCSS` `Jekyll` |
-| [**guangdong-forest-platform**](https://github.com/ZixiangZhouSCAU/guangdong-forest-platform) | ArcMap 10.8 林业插件 | `C#` `.NET` |
-
-## 🛠 Toolbox
+## Toolbox
 
 <div align="center">
 
@@ -67,11 +59,11 @@
 
 <br/>
 
-## 🎯 Now
+## Now
 
-- 🗺️ 把 GIS 的空间数据能力接到三维感知上：点云、配准、建图
-- 🤖 补机器人系统工程：ROS 2 全链路、仿真环境、真机部署
-- 📚 每周精读一篇具身智能论文，笔记放在 [主页](https://zixiangzhouscau.github.io/)
+- 把 GIS 的空间数据能力接到三维感知上：点云、配准、建图
+- 补机器人系统工程：ROS 2 全链路、仿真环境、真机部署
+- 每周精读一篇具身智能论文，笔记放在 [主页](https://zixiangzhouscau.github.io/)
 
 <br/>
 
