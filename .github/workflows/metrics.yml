@@ -28,6 +28,7 @@ jobs:
 
           template: classic
           config_timezone: Asia/Shanghai
+          config_padding: 0, 24 + 12%
 
           # 卡片主体
           base: header, activity, community, repositories, metadata
@@ -42,8 +43,3 @@ jobs:
           # 半年提交日历
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-
-          # 编码习惯（活跃时段、常用语言）
-          plugin_habits: yes
-          plugin_habits_days: 14
-          plugin_habits_charts_type: graph
